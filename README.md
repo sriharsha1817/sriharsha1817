@@ -1,10 +1,10 @@
 <h1 align="center">Hi 👋, I'm Sri Harsha Bommineni</h1>
 
-<h3 align="center">I am a final-year B.Tech Computer Science (AI & ML) student passionate about Artificial Intelligence, Machine Learning, and Software Development. I enjoy building real-world projects using Python, C++, SQL, and Generative AI while solving real-world problems through technology.</h3>
+<h3 align="center">I am a final year B.Tech Computer Science (AI & ML) student passionate about Artificial Intelligence, Machine Learning, and Software Development. I enjoy building real world projects using Python, C++, SQL, and Generative AI while solving real-world problems through technology.</h3>
 
 ## 🚀 About Me
 
-**🎓 Final-year B.Tech in Computer Science (AI & ML)**
+**🎓 Final year B.Tech in Computer Science (AI & ML)**
 
 **🌱 Currently learning Data Structures & Algorithms, System Design, MERN Stack, and Generative AI**
 
